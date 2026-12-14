@@ -1,4 +1,5 @@
 // Name the Pebble Day — a tiny holiday that fits in one pocket.
+// Returning the pebble to its exact spot keeps the goodbye honest — the holiday ends where it began.
 //
 // The whole entry is a single line: the holiday's name, then the one
 // small ritual that celebrates it. This program simply writes that
